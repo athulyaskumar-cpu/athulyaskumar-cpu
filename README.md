@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi there! 👋 I'm Athulya S Kumar
 
-<!--
-**athulyaskumar-cpu/athulyaskumar-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python and Django.
+
+🛠️ Technical Skills
+
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
+- SQL
+
+🚀 Projects
+
+- Child Support, Communication and Problem Solving Management System
+
+🎯 Career Goal
+
+Aspiring to become a Software Developer and build innovative solutions.
+
+📫 Connect with Me
+
+- GitHub: https://github.com/athulyaskumar-cpu
